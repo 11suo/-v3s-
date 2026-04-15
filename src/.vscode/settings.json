@@ -1,0 +1,23 @@
+{
+	"files.exclude": {
+		"**/.git": true,
+		"**/.svn": true,
+		"**/.hg": true,
+		"**/.DS_Store": true,
+		"**/Thumbs.db": true,
+		"**/.git/**": true,
+		"**/.cache": true,
+		"**/.cache/**": true,
+		"**/__pycache__": true,
+		"**/*.o": true,
+		"**/*.ko": true,
+		"**/*.cmd": true,
+		"**/.*.cmd": true,
+		"**/*.mod": true,
+		"**/*.mod.c": true,
+		"**/.*.o.d": true,
+		"**/.idea": true,
+		"**/.vscode": true
+	},
+	"hide-files.files": []
+}
